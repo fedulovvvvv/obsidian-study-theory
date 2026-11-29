@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "-path:99_Ассеты ",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "[\"предмет\":Алгебра]",
+      "color": {
+        "a": 1,
+        "rgb": 14895690
+      }
+    },
+    {
+      "query": "[\"предмет\":Геометрия]",
+      "color": {
+        "a": 1,
+        "rgb": 5168977
+      }
+    },
+    {
+      "query": "[\"предмет\":Вероятность и статистика]",
+      "color": {
+        "a": 1,
+        "rgb": 15545733
+      }
+    },
+    {
+      "query": "[\"предмет\":Физика]",
+      "color": {
+        "a": 1,
+        "rgb": 4341742
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -0.1,
+  "nodeSizeMultiplier": 1.0838243902439,
+  "lineSizeMultiplier": 2.27703414634146,
+  "collapse-forces": false,
+  "centerStrength": 0.350634146341463,
+  "repelStrength": 8.26146341463415,
+  "linkStrength": 0.893853658536585,
+  "linkDistance": 111,
+  "scale": 0.22920135941749187,
+  "close": true
+}

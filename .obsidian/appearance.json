@@ -1,0 +1,9 @@
+{
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "theme-override"
+  ],
+  "showRibbon": true,
+  "cssTheme": "Minimal",
+  "accentColor": ""
+}
