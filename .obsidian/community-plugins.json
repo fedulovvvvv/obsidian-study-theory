@@ -2,5 +2,6 @@
   "obsidian-excalidraw-plugin",
   "obsidian-latex-suite",
   "templater-obsidian",
-  "editing-toolbar"
+  "editing-toolbar",
+  "obsidian-git"
 ]
