@@ -4,5 +4,6 @@
   "spellcheck": false,
   "strictLineBreaks": false,
   "newFileLocation": "folder",
-  "newFileFolderPath": "00_Входящие"
+  "newFileFolderPath": "00_Входящие",
+  "promptDelete": false
 }

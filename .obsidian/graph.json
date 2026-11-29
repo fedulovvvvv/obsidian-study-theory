@@ -1,11 +1,11 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "-path:99_Ассеты ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "[\"предмет\":Алгебра]",
@@ -38,14 +38,14 @@
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": -0.1,
+  "textFadeMultiplier": -0.3,
   "nodeSizeMultiplier": 1.0838243902439,
   "lineSizeMultiplier": 2.27703414634146,
-  "collapse-forces": false,
-  "centerStrength": 0.350634146341463,
-  "repelStrength": 8.26146341463415,
-  "linkStrength": 0.893853658536585,
-  "linkDistance": 111,
-  "scale": 0.22920135941749187,
+  "collapse-forces": true,
+  "centerStrength": 0.331049517284335,
+  "repelStrength": 9.71037060105886,
+  "linkStrength": 0.744627841793834,
+  "linkDistance": 104,
+  "scale": 0.321336386050355,
   "close": true
 }
