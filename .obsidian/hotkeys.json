@@ -22,5 +22,13 @@
       ],
       "key": "Q"
     }
+  ],
+  "editor:toggle-bold": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "B"
+    }
   ]
 }
