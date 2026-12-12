@@ -628,7 +628,7 @@
   "doubleClickLinkOpenViewMode": true,
   "drawingEmbedPrefixWithFilename": true,
   "drawingFilenameDateTime": "YYYY-MM-DD HH.mm.ss",
-  "drawingFilenamePrefix": "Drawing ",
+  "drawingFilenamePrefix": "draw",
   "drawingFilnameEmbedPostfix": " ",
   "drawingOpenCount": 0,
   "dynamicStyling": "colorful",
@@ -663,7 +663,7 @@
   "fadeOutExcalidrawMarkup": false,
   "fieldSuggester": true,
   "focusOnFileTab": true,
-  "folder": "99_Ассеты/Рисунки и изображения",
+  "folder": "00_Входящие",
   "fontAssetsPath": "Excalidraw/CJK Fonts",
   "forceWrap": false,
   "gridSettings": {
@@ -735,7 +735,7 @@
     }
   },
   "markdownNodeOneClickEditing": false,
-  "matchTheme": false,
+  "matchTheme": true,
   "matchThemeAlways": false,
   "matchThemeTrigger": false,
   "mdBorderColor": "Black",
